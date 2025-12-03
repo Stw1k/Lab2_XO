@@ -11,8 +11,6 @@ namespace AwsComprehendDemo
         static async Task Main(string[] args)
         {
             var client = new AmazonComprehendClient(
-    "AKIATW6FJBNK5PWISGFU",
-    "0mk0JmjLFLoZ4oNyPrh/j8pZWKzodeLv17itpfsO",
     Amazon.RegionEndpoint.USEast1
 
 );
